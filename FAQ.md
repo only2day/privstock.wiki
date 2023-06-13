@@ -11,3 +11,7 @@ A: There are some plans to create "PBStocker" which is kind of the same as PrivL
 Q: Can i pay to access PrivStock or PBStocker?
 
 A: PrivStock will not be paid access however, PBStocker will have a paid plan for more customizability and more called PBStocker Plus.
+
+Q: Why do I have to download plugins if you can add it to the bot itself?
+
+A: Adding all of plugins to the bot will decrease the bot's response time and speed so it's better if you choose the plugin and add it yourself.
